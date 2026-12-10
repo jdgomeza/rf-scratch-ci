@@ -1,0 +1,12 @@
+{
+  "name": "rf-scratch-ci",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A scratch repository for RestateFlow's coding-step demo: a small library, its tests and CI.",
+  "scripts": {
+    "test": "node --test test/",
+    "check:changelog": "node scripts/check-changelog.mjs"
+  },
+  "engines": { "node": ">=22" }
+}
