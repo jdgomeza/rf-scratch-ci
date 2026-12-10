@@ -1,6 +1,7 @@
 // Durations as written in config files: "90s", "15m", "2h", "1h30m", "1d2h". Returns milliseconds.
 const UNITS = { d: 86_400_000, h: 3_600_000, m: 60_000, s: 1_000, ms: 1 };
 
+// parse a duration such as 1h30m
 export function parseDuration(text) {
   if (typeof text !== "string" || text.trim() === "") throw new TypeError("duration: expected a non-empty string");
   const s = text.trim();
