@@ -5,7 +5,7 @@
   "type": "module",
   "description": "A scratch repository for RestateFlow's coding-step demo: a small library, its tests and CI.",
   "scripts": {
-    "test": "node --test test/",
+    "test": "node --test \"test/**/*.test.mjs\"",
     "check:changelog": "node scripts/check-changelog.mjs"
   },
   "engines": { "node": ">=22" }
