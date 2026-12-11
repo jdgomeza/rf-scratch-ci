@@ -8,7 +8,7 @@ export function parseDuration(text) {
   let total = 0;
   let m;
   while ((m = re.exec(s)) !== null) {
-    total = UNITS[m[2]] * Number(m[1]);
+    total += UNITS[m[2]] * Number(m[1]);
   }
   if (re.lastIndex !== 0 && re.lastIndex !== s.length) throw new SyntaxError(`duration: cannot parse "${text}"`);
   if (total === 0 && !/^0+(ms|d|h|m|s)$/.test(s)) throw new SyntaxError(`duration: cannot parse "${text}"`);
